@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>IELTS Reading: Bike-sharing Schemes | Full Vocabulary & IELTS Questions</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&family=Merriweather:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        :root { --bg-body: #f0f4fa; --text-primary: #1a2c3e; --b1-color: #e6b422; --b2-color: #2c9c6e; --c1-color: #d45c8c; --c2-color: #9b59b6; --shadow-sm: 0 12px 30px rgba(0, 0, 0, 0.05); --radius-xl: 28px; --radius-lg: 20px; }
+        body { font-family: 'Inter', sans-serif; background: linear-gradient(145deg, #eef2f9 0%, #e2eaf5 100%); height: 100vh; overflow: hidden; font-size: 0.8rem; }
+        .dashboard { display: flex; height: 100%; width: 100%; }
+        .reading-section { width: 55%; background: rgba(255, 255, 255, 0.96); overflow-y: auto; padding: 1.4rem 1.8rem; border-radius: 0 var(--radius-xl) var(--radius-xl) 0; box-shadow: 10px 0 30px -10px rgba(0, 0, 0, 0.08); border-right: 1px solid rgba(0, 0, 0, 0.05); }
+        .quiz-section { width: 45%; background: #f9fbfd; overflow-y: auto; padding: 1.4rem 1.3rem; border-left: 1px solid rgba(0, 0, 0, 0.05); }
+        .reading-section::-webkit-scrollbar, .quiz-section::-webkit-scrollbar { width: 6px; }
+        .reading-section::-webkit-scrollbar-track { background: #e9ecef; border-radius: 10px; }
+        .reading-section::-webkit-scrollbar-thumb { background: #b9c4cf; border-radius: 10px; }
+        h1 { font-family: 'Merriweather', serif; font-size: 1.5rem; font-weight: 700; background: linear-gradient(135deg, #1f3b4c, #2c5a6e); background-clip: text; -webkit-background-clip: text; color: transparent; margin-bottom: 0.2rem; }
+        .brand-link { display: inline-flex; align-items: center; gap: 8px; background: #f1f5f9; padding: 4px 12px; border-radius: 60px; font-weight: 500; font-size: 0.7rem; color: #1e5f7a; text-decoration: none; transition: 0.2s; margin-bottom: 0.8rem; }
+        .brand-group { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin: 0.3rem 0 0.8rem; }
+        .legend { display: flex; justify-content: center; gap: 0.8rem; margin: 0 0 1rem 0; position: sticky; top: 0; background: rgba(255, 255, 255, 0.85); backdrop-filter: blur(12px); padding: 0.4rem 0.8rem; border-radius: 60px; z-index: 20; }
+        .dot { display: inline-flex; align-items: center; gap: 6px; font-weight: 600; font-size: 0.65rem; padding: 2px 8px; border-radius: 40px; background: white; }
+        .dot span { width: 8px; height: 8px; border-radius: 20px; display: inline-block; }
+        .v { cursor: pointer; position: relative; display: inline-block; font-weight: 600; border-radius: 8px; padding: 0 2px; transition: background 0.1s; font-size: inherit; }
+        .v.b1 { background: rgba(230, 180, 34, 0.12); border-bottom: 1.5px solid var(--b1-color); }
+        .v.b2 { background: rgba(44, 156, 110, 0.1); border-bottom: 1.5px solid var(--b2-color); }
+        .v.c1 { background: rgba(212, 92, 140, 0.1); border-bottom: 1.5px solid var(--c1-color); }
+        .v.c2 { background: rgba(155, 89, 182, 0.1); border-bottom: 1.5px solid var(--c2-color); }
+        .dynamic-tooltip { position: fixed; z-index: 10000; background: #1e2f3c; color: #f0f3f8; border-radius: 20px; padding: 10px 14px; width: 280px; max-width: 85vw; font-size: 0.7rem; line-height: 1.4; box-shadow: 0 15px 30px rgba(0, 0, 0, 0.3); pointer-events: none; font-family: 'Inter', sans-serif; backdrop-filter: blur(4px); border: 1px solid rgba(255,255,255,0.1); }
+        .dynamic-tooltip b { color: #f7d44a; display: block; margin-bottom: 4px; font-size: 0.8rem; }
+        .dynamic-tooltip i { font-size: 0.6rem; color: #bfd7e5; display: inline-block; margin-bottom: 4px; }
+        .dynamic-tooltip .synonym { margin-top: 5px; border-top: 1px solid rgba(255,255,255,0.2); padding-top: 4px; color: #b9e6c9; font-size: 0.65rem; }
+        p { font-family: 'Merriweather', serif; font-size: 0.75rem; line-height: 1.55; color: #1f2f3c; margin-bottom: 0.9rem; text-align: justify; }
+        .vocab-table { width: 100%; border-collapse: collapse; margin: 1.5rem 0 0.5rem; background: white; border-radius: 20px; overflow: hidden; box-shadow: 0 6px 14px rgba(0, 0, 0, 0.04); font-size: 0.68rem; }
+        .vocab-table th { background: linear-gradient(135deg, #1f3e48 0%, #2c5a6e 100%); color: white; padding: 8px 6px; font-size: 0.7rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.3px; }
+        .vocab-table td { padding: 8px 6px; border-bottom: 1px solid #eef2f8; }
+        .word-cell { font-weight: 700; }
+        .level-badge { display: inline-block; padding: 2px 6px; border-radius: 20px; font-size: 0.6rem; font-weight: 600; margin-left: 4px; }
+        
+        /* QUIZ STYLES (taken from q.html, adjusted for smaller fonts) */
+        .quiz-card { background: white; border-radius: 18px; margin-bottom: 18px; padding: 0.9rem 1.1rem; box-shadow: 0 6px 14px rgba(0, 0, 0, 0.02); border: 1px solid #eef2f8; }
+        .section-title { font-weight: 700; font-size: 0.85rem; margin-bottom: 0.6rem; color: #1f3e48; border-left: 4px solid var(--b2-color); padding-left: 10px; }
+        .matching-table { width: 100%; border-collapse: collapse; margin: 0.6rem 0; font-size: 0.65rem; }
+        .matching-table th, .matching-table td { border: 1px solid #e2e9f0; padding: 6px 3px; text-align: center; vertical-align: middle; }
+        .matching-table th:first-child, .matching-table td:first-child { text-align: left; background: #fefaf0; font-weight: 600; }
+        .matching-table th { background: #f1f5f9; font-weight: 700; font-size: 0.65rem; }
+        .radio-cell input { width: 14px; height: 14px; cursor: pointer; accent-color: var(--b2-color); margin: 0; }
+        .two-choice-group { display: flex; flex-wrap: wrap; gap: 12px; margin: 10px 0; background: #fafcff; padding: 10px; border-radius: 20px; }
+        .two-choice-item { display: flex; align-items: center; gap: 8px; font-size: 0.68rem; width: calc(50% - 10px); }
+        .two-choice-item input { width: 14px; height: 14px; accent-color: var(--b2-color); margin: 0; cursor: pointer; }
+        .two-choice-item input:disabled { cursor: not-allowed; }
+        .two-choice-item label { cursor: pointer; font-size: 0.68rem; }
+        .summary-input { display: inline-block; width: 100px; margin: 0 3px; vertical-align: middle; }
+        .summary-input input { width: 100%; padding: 4px 6px; font-size: 0.65rem; border-radius: 30px; border: 1.5px solid #d0dae5; text-align: center; background: white; font-weight: 500; }
+        .btn-submit { background: var(--b2-color); color: white; border: none; padding: 8px 16px; border-radius: 40px; font-weight: 700; font-size: 0.7rem; cursor: pointer; width: 100%; transition: 0.2s; margin-top: 10px; box-shadow: 0 2px 6px rgba(44,156,110,0.2); }
+        .btn-submit:hover { background: #237d56; transform: scale(0.98); }
+        .btn-submit:disabled { opacity: 0.6; cursor: not-allowed; transform: none; }
+        .score-area { background: linear-gradient(105deg, #1f3e48, #17323b); border-radius: 40px; padding: 8px 15px; margin-bottom: 18px; display: flex; justify-content: space-between; align-items: center; color: white; font-weight: 600; font-size: 0.75rem; }
+        .reset-quiz { background: rgba(255,255,245,0.2); border: none; color: white; border-radius: 40px; padding: 4px 12px; cursor: pointer; font-size: 0.65rem; transition: 0.2s; }
+        .reset-quiz:hover { background: rgba(255,255,245,0.35); }
+        .explanation-box { background: #eef2f9; border-radius: 14px; padding: 8px 12px; margin-top: 8px; border-left: 4px solid var(--b2-color); display: none; line-height: 1.4; font-size: 0.65rem; }
+        .explanation-box.show { display: block; }
+        .word-detail { background: #fff2df; border-radius: 10px; padding: 4px 8px; margin-top: 5px; font-size: 0.6rem; }
+        .quiz-header-brand { background: #eef2f9; border-radius: 40px; padding: 5px 12px; margin-bottom: 15px; text-align: center; font-size: 0.7rem; font-weight: 500; display: inline-block; width: 100%; }
+        hr { margin: 10px 0; border-color: #e2e9f0; }
+        .badge-passage { background: #eef2fa; padding: 3px 10px; border-radius: 60px; font-size: 0.6rem; font-weight: 500; color: #2c5a6e; }
+        @media (max-width: 950px) { .dashboard { flex-direction: column; } .reading-section, .quiz-section { width: 100%; height: auto; border-radius: 0; } body { overflow: auto; height: auto; } .dashboard { height: auto; } }
+    </style>
+</head>
+<body>
+<div class="dashboard">
+    <!-- LEFT: Reading passage + vocab table (ORIGINAL from b.html) -->
+    <div class="reading-section">
+        <div style="text-align:center;">
+            <h1><i class="fas fa-bicycle"></i> The growth of bike-sharing schemes around the world</h1>
+            <div class="brand-group">
+                <a href="https://www.facebook.com/nvtielts/" class="brand-link" target="_blank"><i class="fas fa-graduation-cap"></i> Nguyễn Văn Thắng - Academic Hub</a>
+            </div>
+        </div>
+        <div class="legend">
+            <div class="dot"><span style="background: var(--b1-color);"></span> B1 (Intermediate)</div>
+            <div class="dot"><span style="background: var(--b2-color);"></span> B2 (Upper-Int)</div>
+            <div class="dot"><span style="background: var(--c1-color);"></span> C1 (Advanced)</div>
+            <div class="dot"><span style="background: var(--c2-color);"></span> C2 (Proficient)</div>
+        </div>
+
+        <!-- FULL READING PASSAGE (highlighted vocabulary, same as b.html) -->
+        <p><strong>A.</strong> The <span class="v b1" data-word="original" data-level="b1">original</span> idea for an <span class="v b1" data-word="urban" data-level="b1">urban</span> bike-sharing <span class="v b2" data-word="scheme" data-level="b2">scheme</span> <span class="v b2" data-word="dates back to" data-level="b2">dates back to</span> a summer's day in Amsterdam in 1965. Provo, the organisation that <span class="v b2" data-word="came up with" data-level="b2">came up with</span> the idea, was a group of <span class="v b1" data-word="Dutch" data-level="b1">Dutch</span> activists who wanted to change society. They believed the scheme, which was known as the Witte Fietsenplan, was an answer to the <span class="v b2" data-word="perceived" data-level="b2">perceived</span> threats of air pollution and <span class="v c1" data-word="consumerism" data-level="c1">consumerism</span>. In the centre of Amsterdam, they painted a small number of used bikes white. They also <span class="v b2" data-word="distributed" data-level="b2">distributed</span> <span class="v b2" data-word="leaflets" data-level="b2">leaflets</span> describing the dangers of cars and inviting people to use the white bikes. The bikes were then left unlocked at various locations around the city, to be used by anyone in need of transport.</p>
+        <p><strong>B.</strong> Luud Schimmelpennink, a Dutch industrial engineer who still lives and cycles in Amsterdam, was heavily <span class="v b2" data-word="involved" data-level="b2">involved</span> in the original scheme. He <span class="v b2" data-word="recalls" data-level="b2">recalls</span> how the scheme succeeded in attracting <span class="v b1" data-word="a great deal of" data-level="b1">a great deal of</span> attention — particularly when it came to publicising Provo's aims — but <span class="v b2" data-word="struggled" data-level="b2">struggled</span> to <span class="v b2" data-word="get off the ground" data-level="b2">get off the ground</span>. The police were <span class="v b2" data-word="opposed to" data-level="b2">opposed to</span> Provo's <span class="v c1" data-word="initiatives" data-level="c1">initiatives</span> and almost as soon as the white bikes were distributed around the city, they removed them. However, for Schimmelpennink and for bike-sharing schemes in general, this was just the beginning. ‘The first Witte Fietsenplan was just a <span class="v b2" data-word="symbolic" data-level="b2">symbolic</span> thing," he says. "We painted a few bikes white, that was all. Things got more serious when I became a member of the Amsterdam city <span class="v b2" data-word="council" data-level="b2">council</span> two years later.”</p>
+        <p><strong>C.</strong> Schimmelpennink <span class="v b2" data-word="seized" data-level="b2">seized</span> this opportunity to <span class="v b1" data-word="present" data-level="b1">present</span> a more <span class="v c1" data-word="elaborate" data-level="c1">elaborate</span> Witte Fietsenplan to the city council. ‘My idea was that the <span class="v b2" data-word="municipality" data-level="b2">municipality</span> of Amsterdam would distribute 10,000 white bikes over the city, for everyone to use,” he explains. ‘I made serious calculations. It <span class="v b2" data-word="turned out" data-level="b2">turned out</span> that a white bicycle — per person, per kilometre — would cost the municipality only 10% of what it <span class="v b2" data-word="contributed" data-level="b2">contributed</span> to public transport per person per kilometre.’ Nevertheless, the council <span class="v b2" data-word="rejected" data-level="b2">rejected</span> the plan. ‘They said that the bicycle belongs to the past. They saw a <span class="v b2" data-word="glorious" data-level="b2">glorious</span> future for the car,’ says Schimmelpennink. But he was not in the least <span class="v b2" data-word="discouraged" data-level="b2">discouraged</span>.</p>
+        <p><strong>D.</strong> Schimmelpennink never stopped believing in bike-sharing, and in the mid-90s, two Danes asked for his help to set up a system in Copenhagen. The result was the world's first large-scale bike-share programme. It worked on a <span class="v b2" data-word="deposit" data-level="b2">deposit</span>: ‘You <span class="v b1" data-word="dropped" data-level="b1">dropped</span> a coin in the bike and when you returned it, you got your money back.’ After setting up the Danish system, Schimmelpennink decided to try his luck again in the Netherlands — and this time he succeeded in <span class="v c1" data-word="arousing" data-level="c1">arousing</span> the interest of the Dutch Ministry of Transport. ‘Times had changed,’ he <span class="v b2" data-word="recalls" data-level="b2">recalls</span>. ‘People had become more <span class="v c1" data-word="environmentally conscious" data-level="c1">environmentally conscious</span>, and the Danish experiment had proved that bike-sharing was a real <span class="v b2" data-word="possibility" data-level="b2">possibility</span>.’ A new Witte Fietsenplan was launched in 1999 in Amsterdam. However, riding a white bike was no longer free; it cost one guilder per trip and payment was made with a chip card developed by the Dutch bank Postbank. Schimmelpennink designed <span class="v c1" data-word="conspicuous" data-level="c1">conspicuous</span>, <span class="v b2" data-word="sturdy" data-level="b2">sturdy</span> white bikes locked in special <span class="v b2" data-word="racks" data-level="b2">racks</span> which could be opened with the chip card — the plan started with 250 bikes, distributed over five <span class="v b1" data-word="stations" data-level="b1">stations</span>.</p>
+        <p><strong>E.</strong> Theo Molenaar, who was a system designer for the project, worked alongside Schimmelpennink. ‘I remember when we were testing the bike racks, he announced that he had already designed better ones. But of course, we had to go through with the ones we had.’ The system, however, was <span class="v c1" data-word="prone to" data-level="c1">prone to</span> <span class="v b2" data-word="vandalism" data-level="b2">vandalism</span> and <span class="v b2" data-word="theft" data-level="b2">theft</span>. ‘After every weekend there would always be a couple of bikes missing,’ Molenaar says. ‘I really have no idea what people did with them, because they could <span class="v b2" data-word="instantly" data-level="b2">instantly</span> be recognised as white bikes.’ But the biggest <span class="v b2" data-word="blow" data-level="b2">blow</span> came when Postbank decided to <span class="v b2" data-word="abolish" data-level="b2">abolish</span> the chip card, because it wasn't <span class="v b2" data-word="profitable" data-level="b2">profitable</span>. ‘That chip card was <span class="v c1" data-word="pivotal" data-level="c1">pivotal</span> to the system,’ Molenaar says. ‘To continue the project we would have needed to set up another system, but the business partner had lost interest.’</p>
+        <p><strong>F.</strong> Schimmelpennink was disappointed, but — characteristically — not for long. In 2002 he got a call from the French advertising <span class="v b2" data-word="corporation" data-level="b2">corporation</span> JC Decaux, who wanted to set up his bike-sharing scheme in Vienna. ‘That went really well. After Vienna, they set up a system in Lyon. Then in 2007, Paris followed. That was a <span class="v c1" data-word="decisive" data-level="c1">decisive</span> moment in the history of bike-sharing.’ The huge and unexpected success of the Parisian bike-sharing programme, which now <span class="v b2" data-word="boasts" data-level="b2">boasts</span> more than 20,000 bicycles, inspired cities all over the world to set up their own schemes, all <span class="v b2" data-word="modelled on" data-level="b2">modelled on</span> Schimmelpennink’s. ‘It's wonderful that this happened,’ he says. ‘But financially I didn't really benefit from it, because I never <span class="v b2" data-word="filed for" data-level="b2">filed for</span> a <span class="v b2" data-word="patent" data-level="b2">patent</span>.’</p>
+        <p><strong>G.</strong> In Amsterdam today, 38% of all trips are made by bike and, along with Copenhagen, it is <span class="v b2" data-word="regarded" data-level="b2">regarded</span> as one of the two most cycle-friendly capitals in the world — but the city never got another Witte Fietsenplan. Molenaar believes this may be because everybody in Amsterdam already has a bike. Schimmelpennink, however, cannot see that this changes Amsterdam's need for a bike-sharing scheme. ‘People who travel on the underground don't carry their bikes around. But often they need <span class="v c1" data-word="additional" data-level="c1">additional</span> transport to reach their final <span class="v b2" data-word="destination" data-level="b2">destination</span>.’ Although he thinks it is strange that a city like Amsterdam does not have a successful bike- sharing scheme, he is <span class="v b2" data-word="optimistic" data-level="b2">optimistic</span> about the future. ‘In the ‘60s we didn’t <span class="v b2" data-word="stand a chance" data-level="b2">stand a chance</span> because people were prepared to give their lives to keep cars in the city. But that <span class="v c1" data-word="mentality" data-level="c1">mentality</span> has totally changed. Today everybody <span class="v b2" data-word="longs for" data-level="b2">longs for</span> cities that are not <span class="v b2" data-word="dominated" data-level="b2">dominated</span> by cars.’</p>
+
+        <!-- Vocabulary table (complete) -->
+        <table class="vocab-table" id="vocab-table">
+            <thead><tr><th>📖 Word</th><th>🔊 IPA</th><th>🇻🇳 Meaning</th><th>🔁 Synonym(s)</th> </thead>
+            <tbody id="vocab-table-body"></tbody>
+          </table>
+    </div>
+
+    <!-- RIGHT: IELTS Reading questions (Questions 14-26 from q.html) with smaller font -->
+    <div class="quiz-section">
+        <div class="score-area">
+            <span><i class="fas fa-chart-line"></i> IELTS READING SCORE</span>
+            <span id="scoreDisplay">0 / 13</span>
+            <button class="reset-quiz" id="resetQuizBtn"><i class="fas fa-sync-alt"></i> Reset</button>
+        </div>
+        <div class="quiz-header-brand">
+            <i class="fas fa-chalkboard-teacher"></i> <strong>Nguyễn Văn Thắng - Academic Reading</strong> — <a href="https://www.facebook.com/nvtielts/" target="_blank" style="color:#1e5f7a;">facebook.com/nvtielts</a>
+        </div>
+        <div id="quiz-container"></div>
+    </div>
+</div>
+
+<script>
+    // ======================= VOCABULARY DATABASE (for tooltips & table) =======================
+    const vocabulary = [
+        { w: "original", lvl: "b1", en: "first or earliest", vn: "Ban đầu, nguyên bản", syn: "initial, first", ipa: "/əˈrɪdʒ.ɪ.nəl/" },
+        { w: "urban", lvl: "b1", en: "relating to a city", vn: "Đô thị", syn: "city, metropolitan", ipa: "/ˈɜː.bən/" },
+        { w: "scheme", lvl: "b2", en: "organized plan", vn: "Kế hoạch, chương trình", syn: "plan, project", ipa: "/skiːm/" },
+        { w: "dates back to", lvl: "b2", en: "originates from", vn: "Có từ, bắt nguồn từ", syn: "originates in, stems from", ipa: "phrase" },
+        { w: "came up with", lvl: "b2", en: "thought of, invented", vn: "Nghĩ ra, đề xuất", syn: "devised, conceived", ipa: "phrase" },
+        { w: "Dutch", lvl: "b1", en: "from the Netherlands", vn: "Hà Lan", syn: "Netherlandic", ipa: "/dʌtʃ/" },
+        { w: "perceived", lvl: "b2", en: "seen or regarded", vn: "Được nhận thức", syn: "viewed, considered", ipa: "/pəˈsiːvd/" },
+        { w: "consumerism", lvl: "c1", en: "preoccupation with buying goods", vn: "Chủ nghĩa tiêu dùng", syn: "materialism", ipa: "/kənˈsjuː.mə.rɪ.zəm/" },
+        { w: "distributed", lvl: "b2", en: "gave out, spread", vn: "Phân phối", syn: "dispersed, allocated", ipa: "/dɪˈstrɪb.juː.tɪd/" },
+        { w: "leaflets", lvl: "b2", en: "printed sheets of paper for advertising", vn: "Tờ rơi", syn: "brochures, flyers", ipa: "/ˈliː.flət/" },
+        { w: "involved", lvl: "b2", en: "participating", vn: "Tham gia", syn: "engaged, participating", ipa: "/ɪnˈvɒlvd/" },
+        { w: "recalls", lvl: "b2", en: "remembers", vn: "Nhớ lại", syn: "remembers, recollects", ipa: "/rɪˈkɔːlz/" },
+        { w: "a great deal of", lvl: "b1", en: "a large amount", vn: "Nhiều, rất nhiều", syn: "much, plenty of", ipa: "phrase" },
+        { w: "struggled", lvl: "b2", en: "tried hard", vn: "Đấu tranh", syn: "fought, labored", ipa: "/ˈstrʌɡ.əld/" },
+        { w: "get off the ground", lvl: "b2", en: "start successfully", vn: "Khởi đầu thành công", syn: "launch, begin", ipa: "phrase" },
+        { w: "opposed to", lvl: "b2", en: "against", vn: "Phản đối", syn: "against, in opposition to", ipa: "phrase" },
+        { w: "initiatives", lvl: "c1", en: "new plans", vn: "Sáng kiến", syn: "proposals, schemes", ipa: "/ɪˈnɪʃ.ə.tɪvz/" },
+        { w: "symbolic", lvl: "b2", en: "representative", vn: "Mang tính biểu tượng", syn: "representative, emblematic", ipa: "/sɪmˈbɒl.ɪk/" },
+        { w: "council", lvl: "b2", en: "administrative body", vn: "Hội đồng", syn: "assembly, committee", ipa: "/ˈkaʊn.səl/" },
+        { w: "seized", lvl: "b2", en: "took eagerly", vn: "Nắm bắt", syn: "grabbed, exploited", ipa: "/siːzd/" },
+        { w: "present", lvl: "b1", en: "introduce or show", vn: "Trình bày, giới thiệu", syn: "show, introduce", ipa: "/prɪˈzent/" },
+        { w: "elaborate", lvl: "c1", en: "detailed", vn: "Chi tiết", syn: "intricate, detailed", ipa: "/ɪˈlæb.ər.ət/" },
+        { w: "municipality", lvl: "b2", en: "local administrative district", vn: "Khu tự quản, thành phố", syn: "city, local authority", ipa: "/mjuːˌnɪs.ɪˈpæl.ə.ti/" },
+        { w: "turned out", lvl: "b2", en: "proved to be the case", vn: "Hóa ra", syn: "ended up, proved", ipa: "phrase" },
+        { w: "contributed", lvl: "b2", en: "gave", vn: "Đóng góp", syn: "donated, provided", ipa: "/kənˈtrɪb.juː.tɪd/" },
+        { w: "rejected", lvl: "b2", en: "refused", vn: "Từ chối, bác bỏ", syn: "refused, dismissed", ipa: "/rɪˈdʒek.tɪd/" },
+        { w: "glorious", lvl: "b2", en: "magnificent", vn: "Huy hoàng", syn: "splendid, magnificent", ipa: "/ˈɡlɔː.ri.əs/" },
+        { w: "discouraged", lvl: "b2", en: "lost hope", vn: "Nản lòng", syn: "disheartened", ipa: "/dɪˈskʌr.ɪdʒd/" },
+        { w: "deposit", lvl: "b2", en: "money paid as guarantee", vn: "Tiền đặt cọc", syn: "down payment", ipa: "/dɪˈpɒz.ɪt/" },
+        { w: "dropped", lvl: "b1", en: "let fall", vn: "Thả, bỏ", syn: "released, inserted", ipa: "/drɒpt/" },
+        { w: "arousing", lvl: "c1", en: "stimulating", vn: "Kích thích", syn: "provoking", ipa: "/əˈraʊ.zɪŋ/" },
+        { w: "environmentally conscious", lvl: "c1", en: "eco-aware", vn: "Có ý thức môi trường", syn: "green, eco-friendly", ipa: "phrase" },
+        { w: "possibility", lvl: "b2", en: "chance", vn: "Khả năng", syn: "potential", ipa: "/ˌpɒs.əˈbɪl.ə.ti/" },
+        { w: "conspicuous", lvl: "c1", en: "noticeable", vn: "Nổi bật", syn: "prominent", ipa: "/kənˈspɪk.ju.əs/" },
+        { w: "sturdy", lvl: "b2", en: "strong", vn: "Chắc chắn", syn: "robust", ipa: "/ˈstɜː.di/" },
+        { w: "racks", lvl: "b2", en: "frames for holding things", vn: "Giá đỡ", syn: "stands, holders", ipa: "/ræks/" },
+        { w: "stations", lvl: "b1", en: "places where transport stops", vn: "Trạm, điểm dừng", syn: "stops, depots", ipa: "/ˈsteɪ.ʃənz/" },
+        { w: "prone to", lvl: "c1", en: "susceptible", vn: "Dễ bị", syn: "liable to", ipa: "phrase" },
+        { w: "vandalism", lvl: "b2", en: "deliberate destruction", vn: "Hành vi phá hoại", syn: "damage, defacement", ipa: "/ˈvæn.dəl.ɪ.zəm/" },
+        { w: "theft", lvl: "b2", en: "act of stealing", vn: "Trộm cắp", syn: "stealing, robbery", ipa: "/θeft/" },
+        { w: "instantly", lvl: "b2", en: "immediately", vn: "Ngay lập tức", syn: "immediately, at once", ipa: "/ˈɪn.stənt.li/" },
+        { w: "blow", lvl: "b2", en: "setback", vn: "Đòn, cú sốc", syn: "setback, shock", ipa: "/bləʊ/" },
+        { w: "abolish", lvl: "b2", en: "end formally", vn: "Bãi bỏ", syn: "eliminate", ipa: "/əˈbɒl.ɪʃ/" },
+        { w: "profitable", lvl: "b2", en: "making money", vn: "Có lợi nhuận", syn: "lucrative", ipa: "/ˈprɒf.ɪ.tə.bəl/" },
+        { w: "pivotal", lvl: "c1", en: "crucial", vn: "Then chốt", syn: "critical", ipa: "/ˈpɪv.ə.təl/" },
+        { w: "corporation", lvl: "b2", en: "large company", vn: "Tập đoàn", syn: "company, firm", ipa: "/ˌkɔː.pəˈreɪ.ʃən/" },
+        { w: "decisive", lvl: "c1", en: "conclusive", vn: "Quyết định", syn: "determining", ipa: "/dɪˈsaɪ.sɪv/" },
+        { w: "boasts", lvl: "b2", en: "proudly has", vn: "Tự hào có", syn: "possesses, flaunts", ipa: "/bəʊsts/" },
+        { w: "modelled on", lvl: "b2", en: "based on", vn: "Mô phỏng theo", syn: "patterned after", ipa: "phrase" },
+        { w: "filed for", lvl: "b2", en: "formally applied for", vn: "Nộp đơn xin", syn: "applied for, submitted", ipa: "phrase" },
+        { w: "patent", lvl: "b2", en: "exclusive right", vn: "Bằng sáng chế", syn: "copyright", ipa: "/ˈpeɪ.tənt/" },
+        { w: "regarded", lvl: "b2", en: "considered", vn: "Được coi là", syn: "considered, viewed", ipa: "/rɪˈɡɑː.dɪd/" },
+        { w: "additional", lvl: "c1", en: "extra", vn: "Bổ sung", syn: "further", ipa: "/əˈdɪʃ.ən.əl/" },
+        { w: "destination", lvl: "b2", en: "end point", vn: "Điểm đến", syn: "goal", ipa: "/ˌdes.tɪˈneɪ.ʃən/" },
+        { w: "optimistic", lvl: "b2", en: "hopeful", vn: "Lạc quan", syn: "positive", ipa: "/ˌɒp.tɪˈmɪs.tɪk/" },
+        { w: "stand a chance", lvl: "b2", en: "have a possibility of success", vn: "Có cơ hội", syn: "have a shot", ipa: "phrase" },
+        { w: "mentality", lvl: "c1", en: "mindset", vn: "Tư duy", syn: "outlook", ipa: "/menˈtæl.ə.ti/" },
+        { w: "longs for", lvl: "b2", en: "desires strongly", vn: "Khao khát", syn: "yearns for, craves", ipa: "phrase" },
+        { w: "dominated", lvl: "b2", en: "controlled", vn: "Thống trị", syn: "overpowered", ipa: "/ˈdɒm.ɪ.neɪ.tɪd/" }
+    ];
+
+    // Build vocab table
+    const tbodyElem = document.getElementById("vocab-table-body");
+    vocabulary.forEach(item => {
+        const levelBadge = `<span class="level-badge" style="background:var(--${item.lvl}-color); color:white;">${item.lvl.toUpperCase()}</span>`;
+        tbodyElem.innerHTML += `<tr><td class="word-cell"><b style="color:var(--${item.lvl}-color)">${item.w}</b> ${levelBadge}</td><td><i>${item.ipa}</i></td><td><b>${item.vn}</b></td><td>${item.syn}</td></tr>`;
+    });
+
+    // Tooltip logic (unchanged)
+    let activeTooltip = null, hideTimeout = null;
+    function getTooltipContent(wordKey) {
+        const entry = vocabulary.find(v => v.w.toLowerCase() === wordKey.toLowerCase());
+        if (entry) {
+            return `<b>📌 ${entry.w} (${entry.lvl.toUpperCase()})</b><i>${entry.ipa}</i><br>🇬🇧 ${entry.en}<br>🇻🇳 ${entry.vn}<div class="synonym">🔁 Synonyms: ${entry.syn}</div>`;
+        }
+        return `<b>🔍 ${wordKey}</b><br>Academic term (see table)`;
+    }
+    function createTooltip(content, target) {
+        const rect = target.getBoundingClientRect();
+        const div = document.createElement('div'); div.className = 'dynamic-tooltip'; div.innerHTML = content;
+        document.body.appendChild(div);
+        const tr = div.getBoundingClientRect();
+        let top = rect.top - tr.height - 10, left = rect.left + rect.width/2 - tr.width/2;
+        if (top < 10) top = rect.bottom + 10;
+        if (left < 10) left = 10;
+        if (left + tr.width > window.innerWidth - 10) left = window.innerWidth - tr.width - 10;
+        div.style.top = `${top}px`; div.style.left = `${left}px`;
+        return div;
+    }
+    function showTooltip(e) {
+        const target = e.currentTarget; const word = target.getAttribute('data-word');
+        if (!word) return;
+        if (hideTimeout) clearTimeout(hideTimeout);
+        if (activeTooltip) activeTooltip.remove();
+        activeTooltip = createTooltip(getTooltipContent(word), target);
+    }
+    function hideTooltip() {
+        if (hideTimeout) clearTimeout(hideTimeout);
+        hideTimeout = setTimeout(() => { if(activeTooltip){ activeTooltip.remove(); activeTooltip=null; } }, 150);
+    }
+    document.querySelectorAll('.v').forEach(el => {
+        el.addEventListener('mouseenter', showTooltip); el.addEventListener('mouseleave', hideTooltip);
+        const word = el.getAttribute('data-word');
+        if(word) el.addEventListener('click', (e) => { e.stopPropagation(); window.speechSynthesis.cancel(); const utterance = new SpeechSynthesisUtterance(word); utterance.lang = 'en-GB'; window.speechSynthesis.speak(utterance); });
+    });
+
+    // ======================= IELTS QUIZ (from q.html) =======================
+    const correctMap = { q14: "E", q15: "C", q16: "F", q17: "C", q18: "A", correct19_20_list: ["D","B"], correct21_22_list: ["D","E"], q23: "activists", q24: "consumerism", q25: "leaflets", q26: "police" };
+    let user = { q14:"", q15:"", q16:"", q17:"", q18:"", q19:[], q20:[], q21:[], q22:[], q23:"", q24:"", q25:"", q26:"" };
+    let submitted = false;
+
+    function enforceMaxTwo(checkboxGroupName, maxSelections = 2) {
+        const checkboxes = document.querySelectorAll(`input[type="checkbox"][data-group="${checkboxGroupName}"]`);
+        checkboxes.forEach(cb => cb.addEventListener('change', function(e) {
+            const checkedBoxes = Array.from(checkboxes).filter(c => c.checked);
+            if (checkedBoxes.length > maxSelections) { this.checked = false; alert(`You can only select ${maxSelections} options.`); }
+        }));
+    }
+
+    function renderQuiz() {
+        const container = document.getElementById('quiz-container');
+        if (!container) return;
+        const sections = ['A','B','C','D','E','F','G'];
+        let matchHtml = `<div class="quiz-card"><div class="section-title">📍 Questions 14–18 (Paragraph matching)</div>
+        <div style="background:#f0f4fa; padding:8px; border-radius:16px; margin-bottom:12px; font-size:0.65rem;">Which paragraph contains the following information? Write the correct letter, A-G.</div>
+        <table class="matching-table"><thead><tr><th>Question</th>${sections.map(s => `<th>${s}</th>`).join('')}</tr></thead><tbody>`;
+        const qList = [
+            { num: 14, text: "a description of how people misused a bike-sharing scheme" },
+            { num: 15, text: "an explanation of why a proposed bike-sharing scheme was turned down" },
+            { num: 16, text: "a reference to a person being unable to profit from their work" },
+            { num: 17, text: "an explanation of the potential savings a bike-sharing scheme would bring" },
+            { num: 18, text: "a reference to the problems a bike-sharing scheme was intended to solve" }
+        ];
+        for (let q of qList) {
+            matchHtml += `<tr><td class="question-cell"><strong>${q.num}.</strong> ${q.text}</td>`;
+            for (let s of sections) {
+                const checked = (user[`q${q.num}`] === s);
+                matchHtml += `<td class="radio-cell"><input type="radio" name="q${q.num}" value="${s}" ${checked ? 'checked' : ''} ${submitted ? 'disabled' : ''}></td>`;
+            }
+            matchHtml += `</tr>`;
+        }
+        matchHtml += `</tbody></table>`;
+        for (let q of qList) matchHtml += `<div id="exp-${q.num}" class="explanation-box"></div>`;
+        matchHtml += `</div>`;
+
+        // Questions 19-20
+        let mcHtml = `<div class="quiz-card"><div class="section-title">🔁 Questions 19 & 20 (Choose TWO)</div>
+        <div style="background:#f0f4fa; padding:8px; border-radius:16px; font-size:0.65rem;">Which TWO statements are made about the Amsterdam bike-sharing scheme of 1999?</div>
+        <div class="two-choice-group" id="group19">`;
+        const opts19 = [{ val:"A", text:"It was initially opposed by a government department."},{ val:"B", text:"It failed when a partner in the scheme withdrew support."},{ val:"C", text:"It aimed to be more successful than the Copenhagen scheme."},{ val:"D", text:"It was made possible by a change in people's attitudes."},{ val:"E", text:"It attracted interest from a range of bike designers."}];
+        opts19.forEach(opt => { const checked = user.q19.includes(opt.val); mcHtml += `<div class="two-choice-item"><input type="checkbox" value="${opt.val}" data-group="q19" id="mc19_${opt.val}" ${checked ? 'checked' : ''} ${submitted ? 'disabled' : ''}> <label for="mc19_${opt.val}">${opt.val}. ${opt.text}</label></div>`; });
+        mcHtml += `</div><div id="exp-19-20" class="explanation-box"></div></div>`;
+
+        // Questions 21-22
+        let mcHtml2 = `<div class="quiz-card"><div class="section-title">🚲 Questions 21 & 22 (Choose TWO)</div>
+        <div style="background:#f0f4fa; padding:8px; border-radius:16px; font-size:0.65rem;">Which TWO statements are made about Amsterdam today?</div>
+        <div class="two-choice-group" id="group21">`;
+        const opts21 = [{ val:"A", text:"The majority of residents would like to prevent all cars from entering the city."},{ val:"B", text:"There is little likelihood of the city having another bike-sharing scheme."},{ val:"C", text:"More trips in the city are made by bike than by any other form of transport."},{ val:"D", text:"A bike-sharing scheme would benefit residents who use public transport."},{ val:"E", text:"The city has a reputation as a place that welcomes cyclists."}];
+        opts21.forEach(opt => { const checked = user.q21.includes(opt.val); mcHtml2 += `<div class="two-choice-item"><input type="checkbox" value="${opt.val}" data-group="q21" id="mc21_${opt.val}" ${checked ? 'checked' : ''} ${submitted ? 'disabled' : ''}> <label for="mc21_${opt.val}">${opt.val}. ${opt.text}</label></div>`; });
+        mcHtml2 += `</div><div id="exp-21-22" class="explanation-box"></div></div>`;
+
+        // Summary 23-26
+        let summaryHtml = `<div class="quiz-card"><div class="section-title">📝 Questions 23–26 (Summary)</div>
+        <div style="background:#f0f4fa; padding:8px; border-radius:16px; margin-bottom:10px; font-size:0.65rem;">Complete with ONE WORD ONLY from the passage.</div>
+        <div style="font-size:0.68rem; line-height:1.5;">The first bike-sharing scheme was the idea of Provo. The people who belonged to this group were <span class="summary-input"><input type="text" id="inp-23" placeholder="23" ${submitted ? 'disabled' : ''} value="${user.q23}"></span>. They were concerned about damage to the environment and about <span class="summary-input"><input type="text" id="inp-24" placeholder="24" ${submitted ? 'disabled' : ''} value="${user.q24}"></span>, and believed that the bike-sharing scheme would draw attention to these issues. As well as painting some bikes white, they handed out <span class="summary-input"><input type="text" id="inp-25" placeholder="25" ${submitted ? 'disabled' : ''} value="${user.q25}"></span> that condemned the use of cars. However, the scheme was not a great success: almost as quickly as Provo left the bikes around the city, the <span class="summary-input"><input type="text" id="inp-26" placeholder="26" ${submitted ? 'disabled' : ''} value="${user.q26}"></span> took them away.</div>
+        <div id="exp-summary" class="explanation-box"></div></div>`;
+        container.innerHTML = matchHtml + mcHtml + mcHtml2 + summaryHtml + `<button id="submitBtn" class="btn-submit" ${submitted ? 'disabled' : ''}>✅ Check Answers & Show Explanations</button>`;
+        if (!submitted) {
+            for (let i=14; i<=18; i++) document.querySelectorAll(`input[name="q${i}"]`).forEach(r => r.addEventListener('change', (e) => { if(e.target.checked) user[`q${i}`] = e.target.value; }));
+            const checkboxes19 = document.querySelectorAll('input[data-group="q19"]');
+            const checkboxes21 = document.querySelectorAll('input[data-group="q21"]');
+            const attachLimit = (groupCheckboxes, userArray, maxSel=2) => { groupCheckboxes.forEach(cb => cb.addEventListener('change', () => { const checked = Array.from(groupCheckboxes).filter(c => c.checked).map(c => c.value); if(checked.length > maxSel){ cb.checked=false; alert(`Select max ${maxSel}`); return; } if(userArray === user.q19) user.q19 = checked; else user.q21 = checked; })); };
+            attachLimit(checkboxes19, user.q19, 2); attachLimit(checkboxes21, user.q21, 2);
+            const updateFromUser = () => { checkboxes19.forEach(cb => cb.checked = user.q19.includes(cb.value)); checkboxes21.forEach(cb => cb.checked = user.q21.includes(cb.value)); };
+            updateFromUser();
+            for(let i=23;i<=26;i++) document.getElementById(`inp-${i}`)?.addEventListener('input', (e) => { user[`q${i}`] = e.target.value.trim().toLowerCase(); });
+            document.getElementById('submitBtn')?.addEventListener('click', evaluateQuiz);
+        } else evaluateQuiz();
+    }
+
+    function evaluateQuiz() {
+        submitted = true;
+        let total = 0;
+        for (let i=14; i<=18; i++) { const ok = (user[`q${i}`] === correctMap[`q${i}`]); if(ok) total++; const expDiv = document.getElementById(`exp-${i}`); if(expDiv){ let explain=""; if(i===14) explain="Paragraph E: vandalism/theft (bikes missing) → misuse."; if(i===15) explain="Paragraph C: council rejected because they saw future for car."; if(i===16) explain="Paragraph F: never filed for patent → no profit."; if(i===17) explain="Paragraph C: white bike cost only 10% of public transport → savings."; if(i===18) explain="Paragraph A: answer to air pollution and consumerism."; expDiv.innerHTML = `<strong>${ok?'✅ Correct':'❌ Incorrect'}</strong><br>Your: ${user[`q${i}`]||'none'} | Correct: ${correctMap[`q${i}`]}<br><strong>📖 Explanation:</strong> ${explain}`; expDiv.classList.add('show'); } }
+        const user19 = user.q19||[]; const score19 = user19.filter(c=>correctMap.correct19_20_list.includes(c)).length; total+=score19;
+        const exp1920 = document.getElementById('exp-19-20'); if(exp1920){ exp1920.innerHTML = `<strong>${score19===2?'✅ Perfect':score19===1?'⚠️ Partial':'❌ Incorrect'}</strong><br>Your: ${user19.join(',')||'none'} | Correct: D and B.<br>Score: ${score19}/2<br>📖 Explanation: D: change in attitudes (para D), B: partner withdrew support (para E).`; exp1920.classList.add('show'); }
+        const user21 = user.q21||[]; const score21 = user21.filter(c=>correctMap.correct21_22_list.includes(c)).length; total+=score21;
+        const exp2122 = document.getElementById('exp-21-22'); if(exp2122){ exp2122.innerHTML = `<strong>${score21===2?'✅ Perfect':score21===1?'⚠️ Partial':'❌ Incorrect'}</strong><br>Your: ${user21.join(',')||'none'} | Correct: D and E.<br>Score: ${score21}/2<br>📖 Explanation: D: benefits public transport users (para G), E: cycle-friendly reputation (para G).`; exp2122.classList.add('show'); }
+        let sumCorrect=0; let sumDetails="";
+        for(let i=23;i<=26;i++){ const ans=user[`q${i}`]||"", corr=correctMap[`q${i}`]; const ok=(ans===corr); if(ok) sumCorrect++; sumDetails+=`<p><strong>${i}.</strong> Your: "${ans||'blank'}" → ${ok?'✓ Correct':'✗ Wrong (correct: '+corr+')'}</p>`; if(i===23) sumDetails+=`<div class="word-detail">📖 'activists' – Paragraph A: 'a group of Dutch activists'</div>`; if(i===24) sumDetails+=`<div class="word-detail">📖 'consumerism' – Paragraph A: 'threats of air pollution and consumerism'</div>`; if(i===25) sumDetails+=`<div class="word-detail">📖 'leaflets' – Paragraph A: 'distributed leaflets'</div>`; if(i===26) sumDetails+=`<div class="word-detail">📖 'police' – Paragraph B: 'The police were opposed... removed them'</div>`; }
+        total+=sumCorrect;
+        const sumExp = document.getElementById('exp-summary'); if(sumExp){ sumExp.innerHTML = `<strong>📋 Summary results</strong>${sumDetails}<br><strong>Score: ${sumCorrect}/4</strong>`; sumExp.classList.add('show'); }
+        document.getElementById('scoreDisplay').innerText = `${total} / 13`;
+        document.querySelectorAll('input, select, button').forEach(el => { if(el.id !== 'resetQuizBtn') el.disabled = true; });
+        const sb = document.getElementById('submitBtn'); if(sb) sb.disabled = true;
+    }
+
+    function resetAll() {
+        user = { q14:"",q15:"",q16:"",q17:"",q18:"", q19:[],q20:[], q21:[],q22:[], q23:"",q24:"",q25:"",q26:"" };
+        submitted = false;
+        renderQuiz();
+        document.getElementById('scoreDisplay').innerText = "0 / 13";
+    }
+    document.getElementById('resetQuizBtn').addEventListener('click', resetAll);
+    renderQuiz();
+</script>
+</body>
+</html>
